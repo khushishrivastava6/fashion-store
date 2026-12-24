@@ -1,0 +1,39 @@
+
+.hero {
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(25, 20, 18, .75), rgba(25, 20, 18, .1)),
+    url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600")
+    center/cover no-repeat;
+}
+
+.hero h2 {
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.1;
+  max-width: 650px;
+}
+
+.hero p {
+  margin: 20px 0;
+  max-width: 450px;
+  color: #f3e9e2;
+}
+
+.hero a {
+  display: inline-block;
+  padding: 14px 30px;
+  background: white;
+  color: var(--dark);
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-size: 12px;
+}
+
+.hero a:hover {
+  background: var(--primary);
+  color: white;
+}
