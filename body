@@ -1,0 +1,11 @@
+
+<section class="products" id="collections">
+  <div class="section-heading">
+    <p>CURATED FOR YOU</p>
+    <h2>Trending Collections</h2>
+    <span>Discover your next favourite look.</span>
+  </div>
+  <div class="product-grid">
+    <!-- Product cards go here -->
+  </div>
+</section>
