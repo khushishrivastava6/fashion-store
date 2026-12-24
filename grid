@@ -1,0 +1,24 @@
+
+<div class="product-card">
+  <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600" alt="Elegant summer dress">
+  <h3>Elegant Summer Dress</h3>
+  <p>₹1,499</p>
+</div>
+
+<div class="product-card">
+  <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="Classic denim jeans">
+  <h3>Classic Denim Jeans</h3>
+  <p>₹1,899</p>
+</div>
+
+<div class="product-card">
+  <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Chic heels">
+  <h3>Chic Everyday Heels</h3>
+  <p>₹2,299</p>
+</div>
+
+<div class="product-card">
+  <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600" alt="Fashion handbag">
+  <h3>Minimal Leather Bag</h3>
+  <p>₹1,799</p>
+</div>
