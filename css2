@@ -1,0 +1,46 @@
+
+// Fashion Store - Shopping Cart
+
+let cartCount = 0;
+let totalAmount = 0;
+
+const cartDisplay = document.getElementById("cart-count");
+const totalDisplay = document.getElementById("cart-total");
+
+document.querySelectorAll(".add-to-cart").forEach(button => {
+    button.addEventListener("click", function () {
+        const price = Number(this.dataset.price);
+
+        cartCount++;
+        totalAmount += price;
+
+        if (cartDisplay) {
+            cartDisplay.textContent = cartCount;
+        }
+
+        if (totalDisplay) {
+            totalDisplay.textContent = totalAmount.toFixed(2);
+        }
+
+        this.textContent = "Added!";
+        
+        setTimeout(() => {
+            this.textContent = "Add to Cart";
+        }, 1000);
+    });
+});
+
+// Search products
+const searchInput = document.getElementById("searchInput");
+
+if (searchInput) {
+    searchInput.addEventListener("input", function () {
+        const searchValue = this.value.toLowerCase();
+
+        document.querySelectorAll(".fashion-card").forEach(card => {
+            card.style.display = card.textContent
+                .toLowerCase()
+                .includes(searchValue) ? "block" : "none";
+        });
+    });
+}
