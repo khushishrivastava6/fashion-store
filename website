@@ -1,0 +1,26 @@
+
+:root {
+  --primary: #a66b54;
+  --secondary: #d8b9a6;
+  --background: #faf7f2;
+  --dark: #292321;
+  --light: #fffaf5;
+  --muted: #77716d;
+  --border: #e7dcd3;
+}
+
+::selection {
+  background: var(--primary);
+  color: white;
+}
+
+.sale-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.offer-card:hover {
+  border-color: var(--primary);
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
