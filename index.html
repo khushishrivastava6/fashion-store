@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FASHION STORE — Modern apparel, sunglasses, footwear, perfumes, upcoming festival sales, and seamless shopping.">
+  <title>FASHION STORE | Modern Apparel &amp; Accessories</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/overlays.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Skip to shop catalog</a>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <p id="announcementText">Festival Sale Live — Up to 50% off selected styles</p>
+  </div>
+
+  <!-- Step 1: Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button id="menuToggle" class="icon-btn mobile-only" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+        <a href="#top" class="brand" aria-label="Fashion Store Home">
+          <span class="brand-mark" aria-hidden="true">F</span>
+          <span class="brand-text">FASHION STORE</span>
+        </a>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul id="desktopNav"></ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch to dark mode" title="Toggle theme">☾</button>
+        <button id="openOrdersBtn" class="icon-btn" type="button" aria-label="View recent orders" title="Orders">
+          📦<span id="ordersBadge" class="badge-dot hidden">0</span>
+        </button>
+        <button id="openWishlistBtn" class="icon-btn" type="button" aria-label="Open wishlist" title="Wishlist">
+          ♡<span id="wishlistBadge" class="badge-dot hidden">0</span>
+        </button>
+        <button id="openCartBtn" class="icon-btn cart-trigger" type="button" aria-label="Open shopping bag" title="Shopping bag">
+          🛍<span id="cartBadge" class="badge-dot hidden">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Step 2: List the available fashion options -->
+    <section class="section options-section" id="options" aria-labelledby="optionsHeading">
+      <div class="container">
+        <div class="options-header">
+          <p class="eyebrow">Explore Categories</p>
+          <h2 id="optionsHeading">Available Fashion Options</h2>
+        </div>
+        <div id="optionsGrid" class="options-grid"></div>
+      </div>
+    </section>
+
+    <!-- Step 3: Shopping Time Banner -->
+    <section class="hero-banner" aria-labelledby="heroHeading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">Festival &amp; New Season</p>
+          <h1 id="heroHeading">Shopping Time</h1>
+          <p class="hero-sub">
+            Discover breathable everyday essentials, tailored outerwear, classic sneakers,
+            polarized sunglasses, and signature scents — crafted for comfort and lasting style.
+          </p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn btn-accent">Shop Collection</a>
+            <a href="#sales" class="btn btn-outline hero-outline">View Upcoming Sales</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>50%</dt><dd>Max festival markdown</dd></div>
+            <div><dt>$99+</dt><dd>Free express shipping</dd></div>
+            <div><dt>30 Days</dt><dd>Easy size exchanges</dd></div>
+          </dl>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <span class="hero-chip">NEW SEASON · 2026</span>
+            <p class="hero-card-title">Timeless staples.<br>Thoughtful prices.</p>
+            <small>Use code <strong>WELCOME15</strong> for 15% off</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Highlights -->
+    <section class="trust-strip" aria-label="Store highlights">
+      <div class="container trust-grid">
+        <div><strong>Free Shipping</strong><span>Orders over $99</span></div>
+        <div><strong>Authentic Fabrics</strong><span>Quality-checked daily</span></div>
+        <div><strong>Easy Returns</strong><span>30-day return window</span></div>
+        <div><strong>Secure Demo Checkout</strong><span>Card, UPI &amp; COD</span></div>
+      </div>
+    </section>
+
+    <!-- Step 4: Upcoming Sales HTML Table -->
+    <section class="section section-alt" id="sales" aria-labelledby="salesHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Calendar &amp; Offers</p>
+            <h2 id="salesHeading">Our Upcoming Sales</h2>
+          </div>
+          <p class="section-sub">Plan ahead for our biggest seasonal markdowns. Click any promo code to copy it instantly.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="sales-table">
+            <caption class="sr-only">Upcoming Fashion Store festival sales with discounts, dates, and promo codes</caption>
+            <thead>
+              <tr>
+                <th scope="col">Festival</th>
+                <th scope="col">Discount</th>
+                <th scope="col">Starting Date</th>
+                <th scope="col">Ending Date</th>
+                <th scope="col">Promo Code</th>
+              </tr>
+            </thead>
+            <tbody id="salesTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Product Catalog -->
+    <section class="section" id="catalog" aria-labelledby="catalogHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Curated Storefront</p>
+            <h2 id="catalogHeading">Shop the Collection</h2>
+          </div>
+          <span class="catalog-count" id="catalogCount">0 styles</span>
+        </div>
+
+        <div class="category-pills" id="categoryPills" role="group" aria-label="Category filter"></div>
+
+        <div class="catalog-toolbar">
+          <div class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Search t-shirts, coats, sneakers, linen… (press /)" aria-label="Search products">
+          </div>
+          <div class="toolbar-right">
+            <button id="toggleFiltersBtn" class="btn btn-outline btn-sm" type="button" aria-expanded="false">Filters</button>
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+              <option value="newest">Newest Arrivals</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="filterPanel" class="filter-panel hidden">
+          <div class="filter-group">
+            <label for="priceRange">Max price: <strong id="priceRangeVal">$150</strong></label>
+            <input id="priceRange" type="range" min="20" max="150" step="5" value="150">
+          </div>
+          <div class="filter-group">
+            <label for="sizeFilter">Size</label>
+            <select id="sizeFilter">
+              <option value="">All sizes</option>
+            </select>
+          </div>
+          <div class="filter-checks">
+            <label><input id="saleOnlyCheck" type="checkbox"> On sale only</label>
+            <label><input id="newOnlyCheck" type="checkbox"> New arrivals only</label>
+          </div>
+        </div>
+
+        <div id="activeFilters" class="active-filters hidden"></div>
+        <div id="productGrid" class="product-grid"></div>
+        <div class="load-more-wrap">
+          <button id="loadMoreBtn" class="btn btn-outline hidden" type="button">Show more</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Lookbook -->
+    <section class="section section-alt" id="lookbook" aria-labelledby="lookbookHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Style Inspiration</p>
+            <h2 id="lookbookHeading">Seasonal Lookbook</h2>
+          </div>
+          <p class="section-sub">Complete outfits styled by our editors — add every piece straight to your bag in one click.</p>
+        </div>
+        <div id="lookbookGrid" class="lookbook-grid"></div>
+      </div>
+    </section>
+
+    <!-- Step 5: Benefits of FASHION STORE -->
+    <section class="section" id="benefits" aria-labelledby="benefitsHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Why Choose Us</p>
+            <h2 id="benefitsHeading">Fashion Store: Your One-Stop Fashion Destination</h2>
+          </div>
+          <p class="section-sub">
+            Whether you're refreshing everyday campus essentials or dressing for a festival,
+            Fashion Store combines transparent pricing, quality fabrics, and reliable service.
+          </p>
+        </div>
+        <div id="benefitsGrid" class="benefits-grid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section-alt" id="faq" aria-labelledby="faqHeading">
+      <div class="container faq-container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Help &amp; Info</p>
+            <h2 id="faqHeading">Frequently Asked Questions</h2>
+          </div>
+        </div>
+        <div id="faqList" class="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter-section" aria-labelledby="newsHeading">
+      <div class="container newsletter-box">
+        <div>
+          <p class="eyebrow">First Access</p>
+          <h2 id="newsHeading">Unlock 15% off your first order</h2>
+          <p class="muted">Get early festival sale alerts, styling drops, and exclusive member codes.</p>
+        </div>
+        <div class="newsletter-right">
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input id="newsletterEmail" type="email" placeholder="Enter your email address" required>
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+          <p id="newsletterFeedback" class="newsletter-feedback"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Step 6: Footer marking copyrights -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">F</span>
+          <span class="brand-text">FASHION STORE</span>
+        </div>
+        <p class="footer-desc">
+          Affordable, timeless fashion across t-shirts, shirts, pants, footwear, sunglasses, and fragrances.
+        </p>
+      </div>
+      <div>
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#options">Fashion Options</a></li>
+          <li><a href="#sales">Upcoming Sales</a></li>
+          <li><a href="#catalog">Full Catalog</a></li>
+          <li><a href="#lookbook">Lookbook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#benefits">Why Shop With Us</a></li>
+          <li><a href="#faq">FAQ &amp; Returns</a></li>
+          <li><button class="footer-link-btn" type="button" id="footerSizeGuideBtn">Size Guide</button></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Shortcuts</h3>
+        <ul class="shortcut-list">
+          <li><kbd>/</kbd> Search catalog</li>
+          <li><kbd>C</kbd> Open shopping bag</li>
+          <li><kbd>W</kbd> Open wishlist</li>
+          <li><kbd>Esc</kbd> Close dialogs</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 <strong>FASHION STORE</strong>. All rights reserved.</p>
+      <div class="payment-badges" aria-label="Supported payment options">
+        <span>VISA</span><span>Mastercard</span><span>UPI</span><span>COD</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Nav Drawer -->
+  <div id="mobileNavDrawer" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-label="Mobile menu">
+    <aside class="drawer-panel left">
+      <div class="drawer-head">
+        <strong>FASHION STORE</strong>
+        <button id="closeMobileNav" class="icon-btn" type="button" aria-label="Close menu">×</button>
+      </div>
+      <ul id="mobileNavLinks" class="mobile-nav-list"></ul>
+    </aside>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <h2 id="cartDrawerTitle">Shopping Bag</h2>
+        <button id="closeCartDrawer" class="icon-btn" type="button" aria-label="Close shopping bag">×</button>
+      </div>
+      <div id="cartDrawerBody" class="drawer-body"></div>
+      <div id="cartDrawerFoot" class="drawer-foot"></div>
+    </aside>
+  </div>
+
+  <!-- Wishlist Drawer -->
+  <div id="wishlistDrawer" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="wishDrawerTitle">
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <h2 id="wishDrawerTitle">Saved Wishlist</h2>
+        <button id="closeWishlistDrawer" class="icon-btn" type="button" aria-label="Close wishlist">×</button>
+      </div>
+      <div id="wishlistDrawerBody" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Orders Drawer -->
+  <div id="ordersDrawer" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="ordersDrawerTitle">
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <h2 id="ordersDrawerTitle">Recent Orders</h2>
+        <button id="closeOrdersDrawer" class="icon-btn" type="button" aria-label="Close orders">×</button>
+      </div>
+      <div id="ordersDrawerBody" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div id="quickViewModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="quickViewTitle">
+    <div class="modal-card modal-lg">
+      <button id="closeQuickView" class="icon-btn modal-close" type="button" aria-label="Close quick view">×</button>
+      <div id="quickViewBody"></div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div id="sizeGuideModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sizeGuideTitle">
+    <div class="modal-card modal-sm">
+      <div class="modal-head">
+        <h2 id="sizeGuideTitle">Apparel Size Guide</h2>
+        <button id="closeSizeGuide" class="icon-btn" type="button" aria-label="Close size guide">×</button>
+      </div>
+      <div class="unit-toggle" role="group" aria-label="Measurement unit">
+        <button id="unitCmBtn" class="pill-btn active" type="button">Centimeters (cm)</button>
+        <button id="unitInBtn" class="pill-btn" type="button">Inches (in)</button>
+      </div>
+      <div class="table-wrap">
+        <table class="sales-table compact-table">
+          <thead>
+            <tr><th>Size</th><th>Chest</th><th>Waist</th><th>Hips</th></tr>
+          </thead>
+          <tbody id="sizeGuideBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card modal-md">
+      <div class="modal-head">
+        <h2 id="checkoutTitle">Checkout</h2>
+        <button id="closeCheckout" class="icon-btn" type="button" aria-label="Close checkout">×</button>
+      </div>
+      <div id="checkoutBody"></div>
+    </div>
+  </div>
+
+  <div id="toastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
