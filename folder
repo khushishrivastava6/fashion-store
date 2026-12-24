@@ -1,0 +1,33 @@
+
+.offers {
+  padding: 65px 8%;
+  text-align: center;
+  background: #f1e9df;
+}
+
+.offers h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.offer-card {
+  padding: 30px 20px;
+  background: #fffaf5;
+  border: 1px solid #dfcfc1;
+}
+
+.offer-card h3 {
+  letter-spacing: 2px;
+  color: #a66b54;
+}
+
+.offer-card p {
+  color: #666;
+}
