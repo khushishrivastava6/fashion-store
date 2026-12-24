@@ -1,0 +1,61 @@
+
+.footer {
+  background: #1e1917;
+  color: white;
+  padding: 45px 8% 20px;
+  text-align: center;
+}
+
+.footer-brand h2 {
+  font-family: Georgia, serif;
+  letter-spacing: 2px;
+}
+
+.footer-brand p {
+  color: #c5b7ae;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #c58e72;
+}
+
+.copyright {
+  border-top: 1px solid #51423b;
+  padding-top: 18px;
+  color: #aaa;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .offer-grid,
+  .benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .sale-banner {
+    margin: 30px 4%;
+    padding: 25px;
+  }
+
+  .sale-content h2 {
+    font-size: 36px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
