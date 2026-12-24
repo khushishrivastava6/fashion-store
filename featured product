@@ -1,0 +1,30 @@
+
+<section class="products">
+    <h2>Trending This Week</h2>
+    <p>Our most-loved fashion picks.</p>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500"
+                 alt="Elegant dress">
+            <h3>Elegant Summer Dress</h3>
+            <p>₹1,499</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                 alt="Casual sneakers">
+            <h3>Classic Sneakers</h3>
+            <p>₹2,299</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"
+                 alt="Fashion handbag">
+            <h3>Chic Handbag</h3>
+            <p>₹1,899</p>
+        </div>
+
+    </div>
+</section>
