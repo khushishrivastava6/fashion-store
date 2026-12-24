@@ -1,0 +1,14 @@
+{
+  "name": "velour-fashion-store",
+  "version": "1.0.0",
+  "description": "Modern responsive fashion e-commerce storefront built with modular ES modules, CSS custom properties, and Node.js unit tests.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run-all.js",
+    "check": "node scripts/check-syntax.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "license": "MIT"
+}
