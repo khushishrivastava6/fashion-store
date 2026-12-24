@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vogue Avenue | Fashion Store</title>
+</head>
+<body>
+
+    <header>
+        <h1>Vogue Avenue</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#collections">Collections</a>
+            <a href="#sales">Sales</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main id="home">
+        <h2>Your style, your statement.</h2>
+        <p>Discover fashion that defines you.</p>
+    </main>
+
+</body>
+</html>
