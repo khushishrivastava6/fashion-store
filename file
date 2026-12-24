@@ -1,0 +1,19 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+body, button, input {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.section-heading h2 {
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+p {
+  font-size: 15px;
+}
